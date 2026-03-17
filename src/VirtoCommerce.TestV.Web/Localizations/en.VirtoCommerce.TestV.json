@@ -1,0 +1,24 @@
+{
+  "TestV": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-v:access": "Open TestV menu",
+    "test-v:create": "Create TestV related data",
+    "test-v:read": "View TestV related data",
+    "test-v:update": "Update TestV related data",
+    "test-v:delete": "Delete TestV related data"
+  },
+  "settings": {
+    "TestV": {
+      "Enabled": {
+        "title": "TestV Enabled",
+        "description": "TestV Enabled setting"
+      }
+    }
+  }
+}
